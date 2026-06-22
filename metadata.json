@@ -1,0 +1,6 @@
+{
+  "name": "Questionnaire Maker",
+  "description": "Create, share, and collect responses for questionnaires and surveys instantly without signup. Supports beautiful analytics dashboards, drag-and-drop questions, Word-to-Survey conversion, and AI survey generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

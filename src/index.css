@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Comfortaa:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Comfortaa", "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom palette colors */
+  --color-brand-primary: #7c3aed; /* Vibrant Violet */
+  --color-brand-secondary: #ec4899; /* Hot Pink */
+  --color-brand-accent: #f97316; /* Warm Orange */
+  --color-brand-cream: #faf5f0; /* Cream background */
+}
+
+/* Base custom designs for the Vibrant Palette */
+body {
+  background-color: #faf7f2;
+  color: #1c1917;
+  font-family: var(--font-sans);
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(124, 58, 237, 0.05) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, rgba(236, 72, 153, 0.04) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(249, 115, 22, 0.03) 0px, transparent 50%);
+  background-attachment: fixed;
+}
+
+/* Custom class decorators for vibrant visual elements */
+.brand-glow {
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.15);
+}
+
+.card-vibrant {
+  border: 1px solid rgba(224, 215, 201, 0.6);
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-vibrant:hover {
+  border-color: rgba(124, 58, 237, 0.4);
+  box-shadow: 0 10px 30px -10px rgba(124, 58, 237, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn-vibrant-primary {
+  background: linear-gradient(135deg, #7c3aed 0%, #ec4899 50%, #f97316 100%);
+  background-size: 200% auto;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.2);
+}
+
+.btn-vibrant-primary:hover {
+  background-position: right center;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.35);
+  transform: scale(1.01);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #7c3aed 0%, #db2777 50%, #ea580c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
